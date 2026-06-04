@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>snake game</title>
+    <link rel="stylesheet" href="jslearn.css">
+</head>
+<body>
+    <main>
+        <section>
+            <div class ="infos">
+                <div class="info">
+                    <h3>High Score:
+                        <span id="high-score">0</span>
+                    </h3>
+                </div>
+                <div class="info">
+                    <h3> Score:
+                        <span id="score">0</span>
+                    </h3>
+                </div>
+                <div class="info">
+                    <h3>Time:
+                        <span id="time">00:00</span>
+                    </h3>
+                </div>
+            </div>
+
+            <div class ="board"></div>  
+        </section>
+        <div class="modal">
+            <div class="start-game">
+                <h2>Start Game</h2>
+                <p>Welcome to the Snake Game!</p>
+                <button id="start-btn">Start</button>
+            </div>
+        </div>
+
+        <div class="modal1">
+            <div class="reset-game">
+                
+                <h2>Game Over!</h2>
+                <p>play again!</p>
+
+               
+                <button id="restart-btn">Restart</button>
+            </div>
+        </div>
+    </main>
+</body>
+<script src="jslearn.js"></script>
+</html>
